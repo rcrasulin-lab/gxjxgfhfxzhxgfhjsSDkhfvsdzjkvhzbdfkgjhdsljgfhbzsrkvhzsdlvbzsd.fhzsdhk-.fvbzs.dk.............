@@ -1,0 +1,64 @@
+.container{
+ max-width: 1000px; 
+ margin: 0 auto;  
+}
+.container-header{
+display:flex;
+align-items:center;
+justify-content: space-between;
+}
+.video__video{
+    width: 1px;
+    height: 1px;
+}
+.full{
+    width: 400px;
+    height: 10px;
+    background-color: blue;
+}
+.fill-html{
+    width: 56%;
+    height: 10px;
+    background-color: rgb(0, 255, 98);
+}
+.fill-css{
+    width: 50%;
+    height: 10px;
+    background-color: rgb(255, 153, 0);
+}
+.fill-JS{
+    width: 90%;
+    height: 10px;
+    background-color: rgb(255, 0, 0);
+}
+.gallery__img {
+  /* ... существующие стили ... */
+  filter: brightness(1) saturate(1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.gallery__img.clicked {
+  animation: pulse 0.6s ease;
+  filter: brightness(1.2) saturate(1.5) hue-rotate(15deg);
+}
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+
+
+.footer_social_item {
+    width: 100px;
+}
+
+
+.footer_img {
+    width: 100%;
+}
+.hidden-img{
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 50%;
+}
